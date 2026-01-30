@@ -1,0 +1,57 @@
+{
+  "name": "@depasquale/mcp-http-stdio-bridge",
+  "version": "0.1.0",
+  "author": "Anthony DePasquale (anthony@depasquale.org)",
+  "description": "Transparent proxy between stdio and HTTP for MCP servers",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DePasqualeOrg/mcp-http-stdio-bridge"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stdio",
+    "http",
+    "bridge",
+    "proxy"
+  ],
+  "type": "module",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "bin": {
+    "mcp-http-stdio-bridge": "./build/index.js"
+  },
+  "scripts": {
+    "fix": "prettier . --write && eslint . --fix",
+    "lint": "prettier --check . && eslint .",
+    "check": "tsc --noEmit",
+    "build": "rm -rf build && tsc",
+    "start": "node build/index.js",
+    "prepublishOnly": "npm run lint && npm run build"
+  },
+  "files": [
+    "LICENSE",
+    "package.json",
+    "build",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "eventsource-parser": "^3.0.1"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^2.0.0",
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-configs": "github:DePasqualeOrg/eslint-configs",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.47.0"
+  }
+}

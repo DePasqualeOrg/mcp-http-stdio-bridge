@@ -1,0 +1,22 @@
+{
+  "name": "MCP HTTP-Stdio Bridge",
+  "dockerComposeFile": "../docker-compose.dev.yml",
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "ms-vscode.vscode-typescript-next",
+        "streetsidesoftware.code-spell-checker",
+        "docker.docker",
+        "ms-azuretools.vscode-docker",
+        "anthropic.claude-code"
+      ],
+      "settings": {}
+    }
+  },
+  "overrideCommand": false,
+  "postCreateCommand": "echo 'Dev container ready'"
+}
