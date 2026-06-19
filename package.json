@@ -17,6 +17,7 @@
     "proxy"
   ],
   "type": "module",
+  "packageManager": "pnpm@11.8.0",
   "main": "build/index.js",
   "types": "build/index.d.ts",
   "bin": {
@@ -28,7 +29,7 @@
     "check": "tsc --noEmit",
     "build": "rm -rf build && tsc",
     "start": "node build/index.js",
-    "prepublishOnly": "npm run lint && npm run build"
+    "prepublishOnly": "pnpm lint && pnpm build"
   },
   "files": [
     "LICENSE",
